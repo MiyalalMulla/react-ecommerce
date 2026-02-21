@@ -1,0 +1,108 @@
+.cart-body{
+  margin: 0;
+  padding: 0;
+}
+.cart{
+ display: flex;
+ flex-wrap:wrap;
+ gap:20px;
+ justify-content: center;
+}
+.cart-list{
+  list-style: none;
+  width: 220px;
+  border: 2px solid gray;
+  box-shadow: 2px 2px 8px lightgray;
+  padding:20px;
+  text-align: center;
+  border-radius:10px;
+}
+.cart-img{
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin:10px 0;
+}
+.cart-price{
+  display: block;
+  font-weight: bold;
+  margin: 10px 0;
+}
+.btn{
+  width: 100%;
+  background-color: tomato;
+  color:white;
+}
+.btn:hover{
+  background-color: darkred;
+}
+/* Remove default margin */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar container */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color:tomato;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+/* UL */
+.nav {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+/* LI */
+.li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.li a:hover {
+  color: tomato;
+}
+/* Search Input Style */
+
+input[type="search"] {
+  width: 250px;
+  padding: 10px 15px;
+  border: 2px solid #ddd;
+  border-radius: 25px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+/* Focus Effect */
+input[type="search"]:focus {
+  border-color: tomato;
+  box-shadow: 0 0 8px rgba(255, 99, 71, 0.4);
+}
+
+/* Placeholder Style */
+input[type="search"]::placeholder {
+  color: gray;
+  font-size: 13px;
+}
+.nav-main{
+  margin-bottom: 20px;
+}
